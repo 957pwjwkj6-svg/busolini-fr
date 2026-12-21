@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Defender's Clock · Frontier AI and the banks</title>
+<meta name="claude:search" content="A promotion page for a research paper on frontier AI attacks against banks and a remediation framework called The Defender's Clock. Visitors see the attacker and defender timings, the three maturity levels, all practices by domain and three complete practice cards, then subscribe to a weekly newsletter for the full paper and slides. Deep blue and copper, serif headings, like a research landing page.">
+<meta name="description" content="The Defender's Clock: 45 practices in eight domains, each with three maturity levels, an owner and an indicator, to close the gap between attacks that run in minutes and fixes that take weeks. Research paper v3.1 by Olivier Busolini.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#0B2E52;--cop:#B0623A;--cdeep:#8F4A26;--clight:#C27A4C;--tint:#F8EDE5;--ink:#1A1D21;--ink2:#3C4653;--muted:#5B6470;--hair:#E3E7EC;--soft:#C7D3E0;--link:#1A5FA8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;font-variant-numeric:lining-nums tabular-nums}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Source Sans 3",Calibri,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--deep);font-weight:400;line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.top .name{font:600 1.25rem "Cormorant Garamond",Georgia,serif;color:var(--deep);text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:18px;flex-wrap:wrap}.top nav a{color:var(--ink);text-decoration:none;font-size:.92rem}
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;font-size:.95rem}
+.btn.alt{background:#fff;color:var(--deep);border:1px solid var(--deep)}
+.top .btn{padding:8px 14px;font-size:.85rem}
+@media(max-width:760px){.top nav{display:none}}
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:start}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.eb{font-size:.82rem;font-weight:600;color:var(--muted);margin:0 0 14px}
+.hero h1{font-size:clamp(2.4rem,5vw,3.4rem);font-weight:300}
+.hero .sub{font:400 1.45rem/1.3 "Cormorant Garamond",Georgia,serif;color:var(--ink2);margin:12px 0 0}
+.rule{width:68px;height:2px;background:var(--cop);margin:22px 0}
+.hero p.lede{color:var(--ink2);max-width:60ch;margin:0 0 24px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.living{font-size:.85rem;color:var(--muted);margin-top:18px}
+.clock{background:var(--deep);color:#fff;padding:24px 24px 20px}
+.clock h2{color:#fff;font-size:1.6rem}.clock .k{color:var(--soft);font-size:.85rem;margin:4px 0 14px}
+.clock .lab{font-size:.78rem;font-weight:600;color:var(--clight);margin:14px 0 6px}
+.cr{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:6px 0;border-top:1px solid rgba(199,211,224,.25)}
+.cr b{font-weight:600;font-size:1rem}.cr span{display:block;font-size:.88rem;line-height:1.3}.cr small{display:block;color:var(--soft);font-size:.75rem}
+.cr i{display:block;height:6px;margin-top:5px}.cr i.a{background:var(--clight)}.cr i.d{background:#fff}
+.clock .scale{display:flex;justify-content:space-between;font-size:.72rem;color:var(--soft);margin:10px 0 0 84px}
+.photo{margin:28px 0 0}.photo img{display:block;width:100%;height:auto}
+.band{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);background:#fff}
+.nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));}
+.nums div{padding:22px 16px;border-left:1px solid var(--hair)}.nums div:first-child{border-left:0}
+.nums b{display:block;font:300 2.6rem/1 "Source Sans 3",sans-serif;color:var(--deep)}.nums span{font-size:.9rem;color:var(--ink2)}
+@media(max-width:760px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{border-left:0;border-top:1px solid var(--hair)}}
+section.s{padding:64px 0}
+section.s h2{font-size:clamp(2rem,4vw,2.6rem)}
+section.s .dek{color:var(--ink2);max-width:70ch;margin:12px 0 30px}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.levels{grid-template-columns:minmax(0,1fr)}}
+.levels div{border-top:2px solid var(--deep);padding-top:14px}
+.levels div:nth-child(2){border-top-color:var(--cop)}
+.levels h3{font-size:1.7rem;margin-bottom:6px}.levels p{margin:0;color:var(--ink2)}
+.key{background:var(--tint);border-left:2px solid var(--cop);padding:16px 20px;margin:30px 0 0;font:italic 400 1.35rem/1.35 "Cormorant Garamond",Georgia,serif;color:var(--deep)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+@media(max-width:1000px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card header{background:var(--deep);color:#fff;padding:12px 14px}
+.card header span{font-size:.8rem;font-weight:600;color:var(--clight)}
+.card h3{color:#fff;font-size:1.35rem;margin-top:2px}
+.card table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.38}
+.card th{text-align:left;vertical-align:top;width:7.2em;padding:8px 10px 8px 0;color:var(--deep);font-weight:600;border-bottom:1px solid var(--hair)}
+.card td{padding:8px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.card tr.lv th{color:var(--cdeep)}
+.doms{columns:2 460px;column-gap:40px}
+.dom{break-inside:avoid;margin:0 0 30px}
+.dom h3{font-size:1.45rem;border-bottom:1px solid var(--deep);padding-bottom:6px;margin-bottom:4px}
+.dom h3 span{font:600 .85rem "Source Sans 3",sans-serif;color:var(--cop);margin-right:10px}
+.dom ul{list-style:none;margin:0;padding:0}
+.dom li{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:10px;padding:9px 0;border-bottom:1px solid var(--hair);align-items:start}
+.dom .id{font-weight:600;color:var(--deep);font-size:.9rem}
+.dom b{font-weight:600;font-size:.95rem;color:var(--ink)}.dom p{margin:2px 0 0;font-size:.86rem;color:var(--ink2)}
+.dom li a{font-size:.78rem;white-space:nowrap;color:var(--muted)}.dom li.open a{color:var(--cdeep);font-weight:600}
+#subscribe{background:var(--deep);color:#fff}
+#subscribe h2{color:#fff}#subscribe .dek{color:var(--soft)}
+#subscribe ul{margin:0 0 26px;padding-left:1.1em;color:#fff}#subscribe li{margin:4px 0}
+#subscribe .btn{background:var(--cop)}
+#subscribe small{display:block;color:var(--soft);margin-top:14px;font-size:.85rem}
+footer{padding:26px 0;font-size:.85rem;color:var(--muted);border-top:1px solid var(--hair)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="name" href="https://www.busolini.fr/">Olivier Busolini</a>
+<nav><a href="#clock">The clock</a><a href="#levels">Maturity model</a><a href="#practices">Practices</a></nav>
+<a class="btn" href="#subscribe">Get the full research</a></div></header>
+
+<section class="hero" id="clock"><div class="wrap">
+<div>
+<p class="eb">Research paper · The Defender's Clock · version 3.1</p>
+<h1>Frontier AI and the banks</h1>
+<p class="sub">Closing the clock gap</p>
+<div class="rule"></div>
+<p class="lede">Attackers' agents are industrialising old entry points and punish the weakly defended. Attacks run in minutes to hours; fixes still take weeks. The Defender's Clock gives a bank 45 practices in eight domains, each with three maturity levels, an owner and an indicator.</p>
+<div class="cta"><a class="btn" href="#subscribe">Get the full paper and slides</a><a class="btn alt" href="#practices">See the practices</a></div>
+<p class="living">Living research · evidence to 20 December 2026 · reviewed every two to four weeks</p>
+<div class="photo"><img src="/king.jpg" alt="A white chess king on a board fading into deep blue"></div>
+</div>
+<aside class="clock"><h2>Minutes to attack, weeks to fix</h2><p class="k">Bar length on a logarithmic time scale, from seconds to a year</p>
+<p class="lab">Attacker's clock · observed</p><div class="cr"><b>22 sec</b><div><span>Initial access to hand-off to a second group</span><small>Mandiant, median</small><i class="a" style="width:5.3%"></i></div></div><div class="cr"><b>7 min</b><div><span>Destructive stage against cloud resources</span><small>JadePuffer, Microsoft</small><i class="a" style="width:25.0%"></i></div></div><div class="cr"><b>72 min</b><div><span>Initial access to data exfiltration</span><small>Unit 42, fastest cases</small><i class="a" style="width:40.6%"></i></div></div><div class="cr"><b>&lt; 3 hrs</b><div><span>Targeting to privileged cloud access</span><small>Microsoft, Storm-0940</small><i class="a" style="width:46.7%"></i></div></div><div class="cr"><b>1 day</b><div><span>Vendor&#x27;s fix to exploitation in the wild</span><small>NemesIIS, Huntress</small><i class="a" style="width:60.6%"></i></div></div>
+<p class="lab">Defender's clock · measured</p><div class="cr"><b>14 days</b><div><span>Dwell time before detection</span><small>Mandiant, median</small><i class="d" style="width:78.2%"></i></div></div><div class="cr"><b>43 days</b><div><span>Full fix of known-exploited flaws</span><small>Verizon DBIR 2026, median</small><i class="d" style="width:85.7%"></i></div></div><div class="cr"><b>247 days</b><div><span>Breach identified and contained</span><small>IBM, mean</small><i class="d" style="width:97.4%"></i></div></div>
+<div class="scale"><span>1 min</span><span>1 hour</span><span>1 day</span><span>1 month</span><span>1 year</span></div>
+</aside>
+</div></section>
+
+<div class="band"><div class="wrap nums">
+<div><b>23</b><span>attack scenarios, each graded for evidence</span></div>
+<div><b>8</b><span>domains, from the boardroom to the payment rails</span></div>
+<div><b>45</b><span>practices, each with three maturity levels</span></div>
+<div><b>12</b><span>practices that start within 30 days</span></div>
+<div><b>32</b><span>supervisory and agency texts mapped</span></div>
+</div></div>
+
+<section class="s" id="levels"><div class="wrap">
+<h2>Three maturity levels for every practice</h2>
+<p class="dek">The levels are cumulative. Each practice has one indicator, and its indicative threshold marks the Accelerated level. Time-based thresholds are set against a published benchmark where one exists.</p>
+<div class="levels"><div><h3>Baseline</h3><p>What the supervisory texts mapped to the practice ask for or, where none applies, the minimum the author proposes.</p></div><div><h3>Accelerated</h3><p>Runs the practice on the attacker&#x27;s clock, measured in hours.</p></div><div><h3>Adaptive</h3><p>Makes it continuous, largely automated and tested against AI-enabled attackers.</p></div></div>
+<p class="key">The first level is what supervisors already ask for, where they ask. The second runs the same control on the attacker's clock.</p>
+</div></section>
+
+<section class="s" style="background:#F7F9FB" id="cards"><div class="wrap">
+<h2>Three cards, in full</h2>
+<p class="dek">Every practice in the paper has a card like these. The paper adds the supervisory texts, standards, benchmarks and counter-views behind each one, with numbered sources.</p>
+<div class="cards"><div id="card-1-3"><article class="card"><header><span>DC-1.3</span><h3>Strong authentication, no default credentials, no exposed administration</h3></header><table><tr><th>Purpose</th><td>Close the gaps agentic intrusions chain together: weak peripheral logins, default credentials and exposed administrative functions. Proofpoint describes relay phishing that passes the sign-in and its MFA prompt through, against targets in the UAE and Saudi Arabia; phishing-resistant authentication is the control that defeats such a relay.</td></tr><tr class=lv><th>Baseline</th><td>Every externally reachable system inventoried and behind strong authentication; no default credentials; no administrative function reachable without authentication.</td></tr><tr class=lv><th>Accelerated</th><td>Phishing-resistant authentication on all of them.</td></tr><tr class=lv><th>Adaptive</th><td>Exceptions expire automatically.</td></tr><tr><th>Indicator</th><td>Externally reachable systems with default credentials, unauthenticated administrative functions or no phishing-resistant authentication</td></tr><tr><th>Threshold</th><td>0</td></tr><tr><th>Owner</th><td>CISO</td></tr><tr><th>Answers</th><td>Scenarios S15, S16, S18</td></tr></table></article></div><div id="card-4-5"><article class="card"><header><span>DC-4.5</span><h3>A tested stop</h3></header><table><tr><th>Purpose</th><td>Bring any agent to a safe state promptly.</td></tr><tr class=lv><th>Baseline</th><td>A stop mechanism for each material agent.</td></tr><tr class=lv><th>Accelerated</th><td>Stop tested each quarter: halt tasks, revoke credentials, cut tools, preserve evidence. The test covers instructions already in flight and actions already completed.</td></tr><tr class=lv><th>Adaptive</th><td>Stop triggered automatically on threshold breach.</td></tr><tr><th>Indicator</th><td>Material agents whose stop was tested in the quarter</td></tr><tr><th>Threshold</th><td>100%</td></tr><tr><th>Owner</th><td>Head of AI</td></tr><tr><th>Answers</th><td>Scenarios S09, S10, S12</td></tr></table></article></div><div id="card-5-6"><article class="card"><header><span>DC-5.6</span><h3>Cryptographic inventory and agility</h3></header><table><tr><th>Purpose</th><td>Know where public-key cryptography protects the bank, and be able to replace it on short notice.</td></tr><tr class=lv><th>Baseline</th><td>An inventory of cryptographic assets and dependencies, suppliers included, starting with publicly trusted certificate chains; one owner who receives and triages cryptanalysis claims.</td></tr><tr class=lv><th>Accelerated</th><td>Every publicly trusted certificate chain of the bank&#x27;s websites, APIs and apps free of P-256 certification-authority keys before 15 March 2027, the date Chrome intends and Microsoft says Edge, and apps using WebView2, will apply, each with a named owner and a supplier date, the replacement ideally from a CNSA 1.0-compliant authority; any P-256 root relied on by Windows clients replaced before 23 February 2027, when Microsoft removes trust in those roots on Windows; hybrid post-quantum key exchange where clients and servers support it; a migration roadmap approved at the top of the bank.</td></tr><tr class=lv><th>Adaptive</th><td>Cryptography replaceable by configuration across critical services; the inventory maintained automatically.</td></tr><tr><th>Indicator</th><td>Publicly trusted certificate chains of the bank still dependent on a P-256 certification-authority key</td></tr><tr><th>Threshold</th><td>0 P-256 roots by 23 February 2027 (Windows) and 0 P-256 CA keys by 15 March 2027 (Chrome, Edge), the vendors&#x27; dates (provisional until the February 2027 review)</td></tr><tr><th>Owner</th><td>CISO</td></tr><tr><th>Answers</th><td>Scenarios S19</td></tr></table></article></div></div>
+</div></section>
+
+<section class="s" id="practices"><div class="wrap">
+<h2>All 45 practices, by domain</h2>
+<p class="dek">Each practice and its purpose. The three levels, indicator, threshold and owner of every card come with the full paper.</p>
+<div class="doms"><section class="dom"><h3><span>DC-0</span>Govern on the attacker&#x27;s clock</h3><ul><li><span class="id">0.1</span><div><b>Board literacy and challenge</b><p>Directors able to challenge management on AI-enabled cyber risk, not only receive it.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">0.2</span><div><b>Extend the risk appetite</b><p>Put tolerances for frontier-AI cyber risk into the appetite the board already sets.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">0.3</span><div><b>Control intensity scaled to consequence</b><p>Classify each AI use by what its failure would cost, and set controls accordingly.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">0.4</span><div><b>Owners for the three new surfaces</b><p>Name who owns the developer-assistant path, model-facing pipelines and AI credentials.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-1</span>Shrink what can be reached</h3><ul><li><span class="id">1.1</span><div><b>One inventory of what is reachable</b><p>Know every system, API and AI component reachable before login.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">1.2</span><div><b>Take off the internet what need not be there</b><p>Remove or gate code and services that do not need to be reachable before authentication.</p></div><a href="#subscribe">Levels for subscribers</a></li><li class=open><span class="id">1.3</span><div><b>Strong authentication, no default credentials, no exposed administration</b><p>Close the gaps agentic intrusions chain together: weak peripheral logins, default credentials and exposed administrative functions.</p></div><a href="#card-1-3">Open card</a></li><li><span class="id">1.4</span><div><b>Harden customer sign-up and login platforms</b><p>Stop agents from probing and abusing the identity platforms customers and partners sign in through.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-2</span>Fix at machine speed</h3><ul><li><span class="id">2.1</span><div><b>Remediation tolerances in hours or days</b><p>Fix critical internet-facing flaws on the attacker&#x27;s clock.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">2.2</span><div><b>Prioritise what is exploitable</b><p>Spend scarce fixing capacity where attackers go.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">2.3</span><div><b>Capacity to absorb AI-found volume</b><p>Fund the people and automation to fix what AI tools find.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">2.4</span><div><b>Use AI to find and fix, within limits</b><p>Use AI for discovery without leaking code or creating new exposure.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">2.5</span><div><b>Current software, no end-of-life exposure</b><p>Remove the unsupported software that cannot be fixed at any speed.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-3</span>Hold suppliers and AI providers to the pace</h3><ul><li><span class="id">3.1</span><div><b>Suppliers held to the pace</b><p>Make critical suppliers fix at the bank&#x27;s tempo.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">3.2</span><div><b>Blast radius of multi-tenant apps</b><p>Know what a vendor&#x27;s compromised application could reach in the bank&#x27;s tenant.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">3.3</span><div><b>AI-provider concentration and portable access</b><p>Keep access to defensive models if one provider or jurisdiction withdraws or restricts it.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">3.4</span><div><b>Verify what is installed</b><p>Stop tampered packages, installers, extensions and model checkpoints at the door.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">3.5</span><div><b>Let new package versions age before installing</b><p>Avoid installing a poisoned release in the hours before it is caught.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">3.6</span><div><b>Know what sector bodies and supervisors hold</b><p>Treat assessment data held by supervisors, sector utilities and auditors as data that can leak.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-4</span>Govern agents: your own and your customers&#x27;</h3><ul><li><span class="id">4.1</span><div><b>Registry of material agents</b><p>Know which agents act, for whom and with what authority.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">4.2</span><div><b>Bounded authority for agents</b><p>Limit what any agent can do to what its task needs.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">4.3</span><div><b>Everything reaching an agent is untrusted</b><p>Assume prompt injection will happen and limit what it can achieve.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">4.4</span><div><b>Independent monitoring of agents</b><p>Watch agents from outside the agent, and protect the watchers.</p></div><a href="#subscribe">Levels for subscribers</a></li><li class=open><span class="id">4.5</span><div><b>A tested stop</b><p>Bring any agent to a safe state promptly.</p></div><a href="#card-4-5">Open card</a></li><li><span class="id">4.6</span><div><b>Customers&#x27; agents as a channel</b><p>Tell customers&#x27; agents from customers and give them a governed way in.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">4.7</span><div><b>Contain agents with offensive capability</b><p>Keep red-team, benchmark and evaluation agents inside their sandbox, whoever runs them.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">4.8</span><div><b>Re-test agents when the model changes</b><p>Treat a change of the model behind an agent as a change to the agent: an upgrade can weaken resistance to prompt injection and make the agent more likely to proceed without asking where permission is required.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-5</span>Protect secrets, keys and the build chain</h3><ul><li><span class="id">5.1</span><div><b>No secrets in code</b><p>Stop exposed secrets becoming cloud access in minutes.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">5.2</span><div><b>Short-lived, scoped tokens</b><p>Limit what one stolen token can do.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">5.3</span><div><b>AI-provider keys as assets</b><p>Protect keys attackers steal to resell or to reach models.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">5.4</span><div><b>Release controls that hold under pressure</b><p>Keep release approval from being relaxed when deadlines bite.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">5.5</span><div><b>Developer endpoints and AI tools</b><p>Treat the developer&#x27;s machine and AI coding tools as a route into production.</p></div><a href="#subscribe">Levels for subscribers</a></li><li class=open><span class="id">5.6</span><div><b>Cryptographic inventory and agility</b><p>Know where public-key cryptography protects the bank, and be able to replace it on short notice.</p></div><a href="#card-5-6">Open card</a></li></ul></section><section class="dom"><h3><span>DC-6</span>Detect, contain and recover</h3><ul><li><span class="id">6.1</span><div><b>Machine-speed detection</b><p>See an agentic intrusion while it is still running.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.2</span><div><b>Pre-authorised containment</b><p>Contain without waiting for an approval chain.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.3</span><div><b>Revoke at scale</b><p>Cut every session and credential an attacker may hold.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.4</span><div><b>Recovery from bare metal</b><p>Restore critical systems if trust in them is lost.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.5</span><div><b>The day after</b><p>Prepare the hours after a successful attack, supervisors included.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.6</span><div><b>Segment and deny outbound by default</b><p>Limit how far an intruder or a stray agent can move, and what it can send out.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">6.7</span><div><b>Decoys on the attacker&#x27;s path</b><p>Turn an agent&#x27;s exhaustive searching against it: a honeytoken placed where no legitimate user should touch gives a high-confidence alert the moment it is used.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section><section class="dom"><h3><span>DC-7</span>Protect people and the paths to money</h3><ul><li><span class="id">7.1</span><div><b>Out-of-band verification</b><p>Stop a cloned voice or a fake message from moving money.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">7.2</span><div><b>Onboarding tested against deepfakes</b><p>Keep synthetic identities out at onboarding and authentication.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">7.3</span><div><b>Hiring as an attack path</b><p>Stop fake recruiters and candidate assignments reaching staff machines.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">7.4</span><div><b>Signing and payment infrastructure</b><p>Stop one compromised machine or person from moving large sums in minutes.</p></div><a href="#subscribe">Levels for subscribers</a></li><li><span class="id">7.5</span><div><b>No path from an engineer&#x27;s device to signing</b><p>Stop a compromised laptop or internal AI tool from reaching the systems that sign payments.</p></div><a href="#subscribe">Levels for subscribers</a></li></ul></section></div>
+</div></section>
+
+<section class="s" id="subscribe"><div class="wrap">
+<h2>Get the full paper and the slides</h2>
+<p class="dek">Subscribe to <i>Infosec and AI risk watch</i>: every Saturday, what changed that week in cyber and AI risk that a CISO in financial services should act on, and what I think about it. The welcome email carries:</p>
+<ul><li>the full research paper, version 3.1 (20 December 2026): 23 scenarios, all 45 practice cards, the roadmap and the supervisory mapping;</li>
+<li>the presentation, as PDF and PowerPoint, with every table behind it;</li><li>each new version, as the evidence moves.</li></ul>
+<a class="btn" href="https://buttondown.com/busolini">Subscribe to the weekly review</a>
+<small>Free. Confirm your address in the email Buttondown sends you.</small>
+</div></section>
+
+<footer><div class="wrap"><span>© Olivier BUSOLINI - 2026 - No reuse without permission</span><a href="https://www.busolini.fr/">www.busolini.fr</a></div></footer>
+</body></html>
